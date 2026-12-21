@@ -1,6 +1,7 @@
 # AIFFEL_quest_rs
 AIFFEL AI Researcher Programme
 
+```
 AIFFEL_quest_rs
 ├── README.md
 ├── MainQuest
@@ -50,4 +51,4 @@ AIFFEL_quest_rs
     │   └── README.md
     └── DeepDive_09_GenerativeAI
         └── README.md 
-
+```
