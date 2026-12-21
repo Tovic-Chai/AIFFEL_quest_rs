@@ -50,4 +50,4 @@ AIFFEL_quest_rs
     │   └── README.md
     └── DeepDive_09_GenerativeAI
         └── README.md 
-Ctrl + D
+
