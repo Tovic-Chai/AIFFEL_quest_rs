@@ -2,8 +2,11 @@
 AIFFEL AI Researcher Programme
 
 ```
-AIFFEL_quest_rs
+AIFFEL_quest_rs 
 ├── README.md
+├── ETC
+│   ├── D7_project 
+│   │   └── 날씨 좋은 월요일 오후 세 시, 자전거 타는 사람은 몇 명 [프로젝트] (2).ipynb
 ├── MainQuest
 │   ├── MainQuest_01_Exploration
 │   │   └── README.md
